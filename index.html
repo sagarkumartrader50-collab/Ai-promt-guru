@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PromptGuru — AI Seekho, AI Se Kaam Lo</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">⚡</span>
+      <span class="logo-text">Prompt<span class="accent">Guru</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#prompts">Prompts</a></li>
+      <li><a href="#tutorials">Tutorials</a></li>
+      <li><a href="#tools">AI Tools</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="lang-toggle" id="langToggle">🌐 हिंदी</button>
+      <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+      <div class="blob blob3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>🚀</span>
+        <span class="badge-text" data-en="India's #1 AI Prompt Library" data-hi="भारत की #1 AI Prompt Library">India's #1 AI Prompt Library</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line1" data-en="Master AI Tools" data-hi="AI Tools को करें Master">Master AI Tools</span>
+        <span class="line2" data-en="With Perfect Prompts" data-hi="सही Prompts के साथ">With Perfect Prompts</span>
+      </h1>
+      <p class="hero-sub" data-en="Copy ready-made prompts for ChatGPT, Gemini & Claude. Learn how to use AI like a pro — in Hindi & English!" data-hi="ChatGPT, Gemini और Claude के लिए तैयार Prompts copy करें। AI को Pro की तरह use करना सीखें — हिंदी और English में!">Copy ready-made prompts for ChatGPT, Gemini & Claude. Learn how to use AI like a pro — in Hindi & English!</p>
+      <div class="hero-btns">
+        <a href="#prompts" class="btn btn-primary" data-en="Browse Prompts" data-hi="Prompts देखें">Browse Prompts</a>
+        <a href="#tutorials" class="btn btn-outline" data-en="Learn AI Free" data-hi="Free में सीखें">Learn AI Free</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-count="500">0</span><span>+</span><p data-en="Prompts" data-hi="Prompts">Prompts</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-count="50">0</span><span>+</span><p data-en="Tutorials" data-hi="Tutorials">Tutorials</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-count="10000">0</span><span>+</span><p data-en="Users" data-hi="Users">Users</p></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="floating-card card1">
+        <span class="card-icon">🤖</span>
+        <span>ChatGPT Prompt</span>
+        <button class="copy-mini" onclick="copyMini(this, 'Write a professional email for...')">Copy</button>
+      </div>
+      <div class="floating-card card2">
+        <span class="card-icon">💎</span>
+        <span>Gemini Prompt</span>
+        <button class="copy-mini" onclick="copyMini(this, 'Create a business plan for...')">Copy</button>
+      </div>
+      <div class="floating-card card3">
+        <span class="card-icon">⚡</span>
+        <span>Claude Prompt</span>
+        <button class="copy-mini" onclick="copyMini(this, 'Analyze this data and...')">Copy</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AI TOOLS SECTION ========== -->
+  <section class="tools-strip" id="tools">
+    <div class="tools-label" data-en="Works With" data-hi="इनके लिए काम करता है">Works With</div>
+    <div class="tools-logos">
+      <div class="tool-pill chatgpt"><i class="fas fa-robot"></i> ChatGPT</div>
+      <div class="tool-pill gemini"><i class="fas fa-gem"></i> Gemini</div>
+      <div class="tool-pill claude"><i class="fas fa-bolt"></i> Claude</div>
+      <div class="tool-pill copilot"><i class="fab fa-microsoft"></i> Copilot</div>
+      <div class="tool-pill meta"><i class="fas fa-circle"></i> Llama</div>
+    </div>
+  </section>
+
+  <!-- ========== PROMPT LIBRARY ========== -->
+  <section class="prompts-section" id="prompts">
+    <div class="section-header">
+      <div class="section-tag" data-en="Prompt Library" data-hi="Prompt Library">Prompt Library</div>
+      <h2 data-en="Ready-Made Prompts" data-hi="तैयार Prompts">Ready-Made Prompts</h2>
+      <p data-en="Copy & paste these prompts directly into any AI tool" data-hi="इन prompts को directly किसी भी AI tool में paste करें">Copy & paste these prompts directly into any AI tool</p>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs">
+      <button class="tab active" data-filter="all" data-en="All" data-hi="सभी">All</button>
+      <button class="tab" data-filter="business" data-en="Business" data-hi="Business">Business</button>
+      <button class="tab" data-filter="writing" data-en="Writing" data-hi="Writing">Writing</button>
+      <button class="tab" data-filter="coding" data-en="Coding" data-hi="Coding">Coding</button>
+      <button class="tab" data-filter="education" data-en="Education" data-hi="Education">Education</button>
+      <button class="tab" data-filter="social" data-en="Social Media" data-hi="Social Media">Social Media</button>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-bar">
+      <i class="fas fa-search"></i>
+      <input type="text" id="promptSearch" placeholder="Search prompts..." data-en-placeholder="Search prompts..." data-hi-placeholder="Prompts खोजें..."/>
+    </div>
+
+    <!-- Prompt Cards -->
+    <div class="prompts-grid" id="promptsGrid">
+
+      <div class="prompt-card" data-category="business">
+        <div class="prompt-header">
+          <span class="prompt-tag business">Business</span>
+          <span class="prompt-ai">ChatGPT / Claude</span>
+        </div>
+        <h3 data-en="Business Plan Generator" data-hi="Business Plan बनाएं">Business Plan Generator</h3>
+        <p class="prompt-text" id="p1">Create a detailed business plan for a [type of business] targeting [target audience] in India. Include executive summary, market analysis, revenue model, and 6-month action plan.</p>
+        <div class="prompt-footer">
+          <button class="copy-btn" onclick="copyPrompt('p1', this)">
+            <i class="fas fa-copy"></i> <span data-en="Copy Prompt" data-hi="Copy करें">Copy Prompt</span>
+          </button>
+          <span class="prompt-uses">2.3k uses</span>
+        </div>
+      </div>
+
+      <div class="prompt-card" data-category="writing">
+        <div class="prompt-header">
+          <span class="prompt-tag writing">Writing</span>
+          <span class="prompt-ai">ChatGPT / Gemini</span>
+        </div>
+        <h3 data-en="Blog Post Writer" data-hi="Blog Post लिखें">Blog Post Writer</h3>
+        <p class="prompt-text" id="p2">Write an engaging 1000-word blog post about [topic] for [target audience]. Use simple language, add subheadings, bullet points, and end with a strong call-to-action. SEO optimized.</p>
+        <div class="prompt-footer">
+          <button class="copy-btn" onclick="copyPrompt('p2', this)">
+            <i class="fas fa-copy"></i> <span data-en="Copy Prompt" data-hi="Copy करें">Copy Prompt</span>
+          </button>
+          <span class="prompt-uses">1.8k uses</span>
+        </div>
+      </div>
+
+      <div class="prompt-card" data-category="coding">
+        <div class="prompt-header">
+          <span class="prompt-tag coding">Coding</span>
+          <span class="prompt-ai">Claude / ChatGPT</span>
+        </div>
+        <h3 data-en="Code Explainer" data-hi="Code Samjhayein">Code Explainer</h3>
+        <p class="prompt-text" id="p3">Explain this code in simple Hindi/English: [paste your code]. Break it down line by line, explain what each part does, and suggest any improvements or bugs you find.</p>
+        <div class="prompt-footer">
+          <button class="copy-btn" onclick="copyPrompt('p3', this)">
+            <i class="fas fa-copy"></i> <span data-en="Copy Prompt" data-hi="Copy करें">Copy Prompt</span>
+          </button>
+          <span class="prompt-uses">3.1k uses</span>
+        </div>
+      </div>
+
+      <div class="prompt-card" data-category="social">
+        <div class="prompt-header">
+          <span class="prompt-tag social">Social Media</span>
+          <span class="prompt-ai">ChatGPT / Gemini</span>
+        </div>
+        <h3 data-en="Instagram Caption Writer" data-hi="Instagram Caption बनाएं">Instagram Caption Writer</h3>
+        <p class="prompt-text" id="p4">Write 5 engaging Instagram captions for a post about [topic/product]. Include relevant hashtags, emojis, and a call-to-action. Make it trendy and relatable for Indian audience.</p>
+        <div class="prompt-footer">
+          <button class="copy-btn" onclick="copyPrompt('p4', this)">
+            <i class="fas fa-copy"></i> <span data-en="Copy Prompt" data-hi="Copy करें">Copy Prompt</span>
+          </button>
+          <span class="prompt-uses">4.2k uses</span>
+        </div>
+      </div>
+
+      <div class="prompt-card" data-category="education">
+        <div class="prompt-header">
+          <span class="prompt-tag education">Education</span>
+          <span class="prompt-ai">Claude / ChatGPT</span>
+        </div>
+        <h3 data-en="Study Notes Maker" data-hi="Study Notes बनाएं">Study Notes Maker</h3>
+        <p class="prompt-text" id="p5">Create comprehensive study notes for [subject/topic] for [exam name]. Include key points, important formulas, diagrams descriptions, and 10 practice questions with answers.</p>
+        <div class="prompt-footer">
+          <button class="copy-btn" onclick="copyPrompt('p5', this)">
+            <i class="fas fa-copy"></i> <span data-en="Copy Prompt" data-hi="Copy करें">Copy Prompt</span>
+          </button>
+          <span class="prompt-uses">5.5k uses</span>
+        </div>
+      </div>
+
+      <div class="prompt-card" data-category="business">
+        <div class="prompt-header">
+          <span class="prompt-tag business">Business</span>
+          <span class="prompt-ai">ChatGPT / Claude</span>
+        </div>
+        <h3 data-en="Email Writer Pro" data-hi="Professional Email लिखें">Email Writer Pro</h3>
+        <p class="prompt-text" id="p6">Write a professional email to [recipient role] about [topic]. Tone: [formal/friendly]. Include: subject line, greeting, main message, call-to-action, and professional closing. Keep it under 200 words.</p>
+        <div class="prompt-footer">
+          <button class="copy-btn" onclick="copyPrompt('p6', this)">
+            <i class="fas fa-copy"></i> <span data-en="Copy Prompt" data-hi="Copy करें">Copy Prompt</span>
+          </button>
+          <span class="prompt-uses">6.7k uses</span>
+        </div>
+      </div>
+
+    </div>
+    <div class="load-more-wrap">
+      <button class="btn btn-outline load-more" data-en="Load More Prompts" data-hi="और Prompts देखें">Load More Prompts</button>
+    </div>
+  </section>
+
+  <!-- ========== TUTORIALS SECTION ========== -->
+  <section class="tutorials-section" id="tutorials">
+    <div class="section-header">
+      <div class="section-tag" data-en="Free Tutorials" data-hi="Free Tutorials">Free Tutorials</div>
+      <h2 data-en="Learn AI Step by Step" data-hi="Step by Step AI सीखें">Learn AI Step by Step</h2>
+      <p data-en="Beginner to Advanced — All in Hindi & English" data-hi="Beginner से Advanced तक — Hindi और English में">Beginner to Advanced — All in Hindi & English</p>
+    </div>
+    <div class="tutorials-grid">
+
+      <div class="tutorial-card beginner">
+        <div class="tut-badge">Beginner</div>
+        <div class="tut-icon">🤖</div>
+        <h3 data-en="ChatGPT Complete Guide" data-hi="ChatGPT पूरी Guide">ChatGPT Complete Guide</h3>
+        <p data-en="Learn ChatGPT from scratch. Account setup, basic prompts, tips & tricks." data-hi="ChatGPT को शुरू से सीखें। Account setup, basic prompts, tips & tricks.">Learn ChatGPT from scratch. Account setup, basic prompts, tips & tricks.</p>
+        <div class="tut-meta">
+          <span><i class="fas fa-clock"></i> 45 min</span>
+          <span><i class="fas fa-language"></i> Hindi + English</span>
+        </div>
+        <a href="#" class="btn btn-sm" data-en="Start Learning" data-hi="शुरू करें">Start Learning</a>
+      </div>
+
+      <div class="tutorial-card intermediate">
+        <div class="tut-badge">Intermediate</div>
+        <div class="tut-icon">💎</div>
+        <h3 data-en="Prompt Engineering Mastery" data-hi="Prompt Engineering सीखें">Prompt Engineering Mastery</h3>
+        <p data-en="Write perfect prompts that get amazing results. Advanced techniques explained simply." data-hi="Perfect prompts लिखें जो amazing results दें। Advanced techniques को आसान भाषा में समझें।">Write perfect prompts that get amazing results. Advanced techniques explained simply.</p>
+        <div class="tut-meta">
+          <span><i class="fas fa-clock"></i> 90 min</span>
+          <span><i class="fas fa-language"></i> Hindi + English</span>
+        </div>
+        <a href="#" class="btn btn-sm" data-en="Start Learning" data-hi="शुरू करें">Start Learning</a>
+      </div>
+
+      <div class="tutorial-card advanced">
+        <div class="tut-badge">Advanced</div>
+        <div class="tut-icon">⚡</div>
+        <h3 data-en="AI for Business & Income" data-hi="AI से Business और Income">AI for Business & Income</h3>
+        <p data-en="Use AI to run your business, freelance, and earn money. Real strategies that work." data-hi="AI से अपना business चलाएं, freelance करें, और पैसे कमाएं। Real strategies जो काम करती हैं।">Use AI to run your business, freelance, and earn money. Real strategies that work.</p>
+        <div class="tut-meta">
+          <span><i class="fas fa-clock"></i> 2 hours</span>
+          <span><i class="fas fa-language"></i> Hindi + English</span>
+        </div>
+        <a href="#" class="btn btn-sm" data-en="Start Learning" data-hi="शुरू करें">Start Learning</a>
+      </div>
+
+      <div class="tutorial-card beginner">
+        <div class="tut-badge">Beginner</div>
+        <div class="tut-icon">🔥</div>
+        <h3 data-en="Google Gemini Tutorial" data-hi="Google Gemini Tutorial">Google Gemini Tutorial</h3>
+        <p data-en="Master Google's AI tool. Features, prompts, and how to use it for daily work." data-hi="Google के AI tool को master करें। Features, prompts, और daily work के लिए use।">Master Google's AI tool. Features, prompts, and how to use it for daily work.</p>
+        <div class="tut-meta">
+          <span><i class="fas fa-clock"></i> 60 min</span>
+          <span><i class="fas fa-language"></i> Hindi + English</span>
+        </div>
+        <a href="#" class="btn btn-sm" data-en="Start Learning" data-hi="शुरू करें">Start Learning</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="how-section">
+    <div class="section-header">
+      <div class="section-tag" data-en="How It Works" data-hi="कैसे काम करता है">How It Works</div>
+      <h2 data-en="3 Simple Steps" data-hi="3 आसान Steps">3 Simple Steps</h2>
+    </div>
+    <div class="steps-row">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-icon">🔍</div>
+        <h3 data-en="Find Your Prompt" data-hi="अपना Prompt खोजें">Find Your Prompt</h3>
+        <p data-en="Browse our library of 500+ prompts by category" data-hi="500+ prompts में से अपनी category choose करें">Browse our library of 500+ prompts by category</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-icon">📋</div>
+        <h3 data-en="Copy & Customize" data-hi="Copy और Customize करें">Copy & Customize</h3>
+        <p data-en="One click copy, then fill in your details in [ ] brackets" data-hi="One click copy, फिर [ ] में अपनी details भरें">One click copy, then fill in your details in [ ] brackets</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-icon">🚀</div>
+        <h3 data-en="Paste & Get Results" data-hi="Paste करें और Results पाएं">Paste & Get Results</h3>
+        <p data-en="Paste into ChatGPT, Gemini, or Claude and get amazing results!" data-hi="ChatGPT, Gemini, या Claude में paste करें और amazing results पाएं!">Paste into ChatGPT, Gemini, or Claude and get amazing results!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER ========== -->
+  <section class="newsletter-section" id="contact">
+    <div class="newsletter-inner">
+      <div class="nl-left">
+        <h2 data-en="Get New Prompts Every Week" data-hi="हर हफ्ते नए Prompts पाएं">Get New Prompts Every Week</h2>
+        <p data-en="Free newsletter — No spam, only value!" data-hi="Free newsletter — कोई spam नहीं, सिर्फ value!">Free newsletter — No spam, only value!</p>
+      </div>
+      <div class="nl-form">
+        <input type="email" id="emailInput" placeholder="Enter your email" />
+        <button class="btn btn-primary" onclick="subscribe()" data-en="Subscribe Free" data-hi="Free Subscribe करें">Subscribe Free</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">Prompt<span class="accent">Guru</span></span>
+        <p data-en="India's best AI prompt library and learning platform." data-hi="भारत का सबसे अच्छा AI prompt library और learning platform.">India's best AI prompt library and learning platform.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-en="Quick Links" data-hi="Quick Links">Quick Links</h4>
+        <ul>
+          <li><a href="#prompts" data-en="Prompt Library" data-hi="Prompt Library">Prompt Library</a></li>
+          <li><a href="#tutorials" data-en="Tutorials" data-hi="Tutorials">Tutorials</a></li>
+          <li><a href="#" data-en="Submit Prompt" data-hi="Prompt Submit करें">Submit Prompt</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4 data-en="AI Tools" data-hi="AI Tools">AI Tools</h4>
+        <ul>
+          <li><a href="https://chat.openai.com" target="_blank">ChatGPT</a></li>
+          <li><a href="https://gemini.google.com" target="_blank">Google Gemini</a></li>
+          <li><a href="https://claude.ai" target="_blank">Claude AI</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4 data-en="Follow Us" data-hi="Follow करें">Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-telegram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-en="© 2025 PromptGuru. Made with ❤️ for India" data-hi="© 2025 PromptGuru. भारत के लिए ❤️ से बनाया">© 2025 PromptGuru. Made with ❤️ for India</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">✅ Copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
